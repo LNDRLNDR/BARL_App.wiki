@@ -6,6 +6,21 @@ Get the latest version of BARL here:
 
 ---
 
+## 🎮 Useful Resources  
+
+Enhance your spectating and HUD customization experience with these guides:  
+
+- **[Optimal Settings for Spectating](https://github.com/LNDRLNDR/BARL_App/wiki/Optimal--Settings-for-Spectating)**  
+  → Adjust Rocket League settings for the best experience while using BARL.  
+
+- **[Hide the Stats Events (Top Right)](https://github.com/LNDRLNDR/BARL_App/wiki/Hide-the-Stats-Events)**  
+  → Remove in-game stat pop-ups for a cleaner HUD.  
+
+- **[Scale / Move the In-Game HUD](https://github.com/LNDRLNDR/BARL_App/wiki/Scale---Move-the-In%E2%80%90Game-HUD)**  
+  → Adjust the interface scale to fit community designs perfectly.  
+
+---
+
 ## ❓ Troubleshooting  
 
 If you encounter any issues while using BARL, check out the troubleshooting pages below for solutions:  
@@ -24,4 +39,4 @@ If you encounter any issues while using BARL, check out the troubleshooting page
 
 ---
 
-If you need further assistance, contact support in the [Discord](https://discord.gg/GtMVHa2JbP). 
+If you need further assistance, contact support in the [Discord](https://discord.gg/GtMVHa2JbP).  
