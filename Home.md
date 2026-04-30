@@ -37,6 +37,9 @@ If you encounter any issues while using BARL, check out the troubleshooting page
 - **Error 21/22: Communication Blocked**  
   🔗 [Fix Error 21/22](https://github.com/LNDRLNDR/BARL_App/wiki/Error-21-22)  
 
+- **Installation issues - Manual installation**
+  🔗 [Fix installation issues](https://github.com/LNDRLNDR/BARL_App/wiki/Manual-Installation-Fix)  
+
 ---
 
 If you need further assistance, contact support in the [Discord](https://discord.gg/GtMVHa2JbP).  
