@@ -26,3 +26,4 @@ End result:
 
 <img width="134" height="41" alt="image" src="https://github.com/user-attachments/assets/7ddad998-9bec-4343-87f1-2925cf7c6c98" />
 
+Now restart your RocketLeague and join a game!
