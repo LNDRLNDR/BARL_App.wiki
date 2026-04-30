@@ -21,3 +21,8 @@
 6. Unzip the following file and then add move it into the `Config` folder (overwrite if already there):
 
 [TAStatsAPI.zip](https://github.com/user-attachments/files/27243337/TAStatsAPI.zip)
+
+End result:
+
+<img width="134" height="41" alt="image" src="https://github.com/user-attachments/assets/7ddad998-9bec-4343-87f1-2925cf7c6c98" />
+
