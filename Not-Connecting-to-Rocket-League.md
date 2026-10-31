@@ -7,7 +7,7 @@ Try these in order, from quick to more work:
    2. Start BARL and wait until it's done updating.
    3. Then start Rocket League and OBS.
    4. Start a private match with bots to test.
-2. **Install the latest version.** Download it from [Releases](https://github.com/LNDRLNDR/BARL_App/releases) and install it **with Rocket League closed**. You can check your version in BARL's Help tab.
+2. **Install the latest version.** Download it from [Releases](https://github.com/LNDRLNDR/BARL_App/releases) and install it **with Rocket League closed**.
 3. **Manual installation.** Follow the [Manual Installation Fix](Manual-Installation-Fix), then restart Rocket League.
 4. **Reinstall Rocket League.** Last resort only, try the steps above first.
 
