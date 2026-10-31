@@ -1,3 +1,5 @@
+> ⚠️ **Legacy page.** This is for BARL 1.x, which used BakkesMod. BARL 2.0 and newer doesn't need BakkesMod. Having trouble with the current version? Start at the [Home](Home) page.
+
 # Error 3: RCON Plugin Disabled
 
 If you encounter this error, follow these steps to resolve it:
